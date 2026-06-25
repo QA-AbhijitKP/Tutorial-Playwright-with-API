@@ -10,10 +10,21 @@
   "type": "commonjs",
   "devDependencies": {
     "@faker-js/faker": "^10.5.0",
-    "@playwright/test": "^1.61.0",
+    "@playwright/test": "^1.61.1",
     "@types/node": "^26.0.0"
   },
   "dependencies": {
     "luxon": "^3.7.2"
-  }
+  },
+  "directories": {
+    "test": "tests"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abhijitkpjob-web/Automation_PlayWright-API-Tutorial.git"
+  },
+  "bugs": {
+    "url": "https://github.com/abhijitkpjob-web/Automation_PlayWright-API-Tutorial/issues"
+  },
+  "homepage": "https://github.com/abhijitkpjob-web/Automation_PlayWright-API-Tutorial#readme"
 }
