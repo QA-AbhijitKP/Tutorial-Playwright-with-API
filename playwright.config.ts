@@ -28,7 +28,9 @@ export default defineConfig({
     /* Base URL to use in actions like `await page.goto('')`. */
     baseURL: 'https://restful-booker.herokuapp.com',
     extraHTTPHeaders:{
-      Accept:"Application/json"
+      Accept:"Application/json",
+      "Content-Type": "Application/json",
+      Autherization:"Basic YWRujvbkdusbnl",
     },
 
 
